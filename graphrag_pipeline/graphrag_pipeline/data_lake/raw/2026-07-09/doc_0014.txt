@@ -1,0 +1,2 @@
+Meeting Note #0014 — Project Alpha Sync
+Bharat Nair reports directly to the Department of Marketing on Project Alpha matters. Project Alpha is led by Elena Petrova and uses technology PyTorch. Project Alpha relies on Snowflake for its core data infrastructure. The current status of Project Alpha is completed ahead of schedule.

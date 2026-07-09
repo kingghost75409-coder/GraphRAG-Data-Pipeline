@@ -1,0 +1,2 @@
+Meeting Note #0010 — Project Zephyr Sync
+The current status of Project Zephyr is on track. Project Zephyr relies on Snowflake for its core data infrastructure. Project Zephyr is funded by Department of Marketing. Project Zephyr is funded by Department of Marketing.

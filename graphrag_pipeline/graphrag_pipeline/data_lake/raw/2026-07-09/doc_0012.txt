@@ -1,0 +1,2 @@
+Meeting Note #0012 — Project Nightingale Sync
+Alice Chen reports directly to the Department of Operations on Project Nightingale matters. Project Nightingale is led by Alice Chen and uses technology PostgreSQL. Project Nightingale is funded by Department of Operations. Project Nightingale is led by Alice Chen and uses technology Terraform. Elena Petrova reports directly to the Department of R&D on Project Nightingale matters. Project Nightingale is funded by Department of Marketing. Bharat Nair reports directly to the Department of R&D on Project Nightingale matters.

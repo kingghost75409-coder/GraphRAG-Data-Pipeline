@@ -1,0 +1,2 @@
+Meeting Note #0013 — Project Nightingale Sync
+The current status of Project Nightingale is at risk. Project Nightingale relies on Apache Kafka for its core data infrastructure. Bharat Nair collaborates with Department of R&D to deliver Project Nightingale on PostgreSQL. Project Nightingale relies on PyTorch for its core data infrastructure. Project Nightingale relies on PostgreSQL for its core data infrastructure. Project Nightingale is led by Bharat Nair and uses technology PyTorch. Project Nightingale is led by Carla Gomez and uses technology PostgreSQL.

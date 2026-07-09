@@ -1,0 +1,2 @@
+Meeting Note #0004 — Project Nightingale Sync
+Project Nightingale is funded by Department of Marketing. The current status of Project Nightingale is at risk. The current status of Project Nightingale is on track. Project Nightingale is funded by Department of Operations. Project Nightingale relies on Snowflake for its core data infrastructure.

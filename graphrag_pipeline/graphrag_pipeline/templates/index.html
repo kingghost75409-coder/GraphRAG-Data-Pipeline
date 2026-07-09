@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GraphRAG Query Interface</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f4f6fb; color: #1d1e22; }
+    .container { max-width: 900px; margin: 3rem auto; padding: 2rem; background: #ffffff; border-radius: 16px; box-shadow: 0 20px 60px rgba(24, 32, 71, 0.08); }
+    h1 { margin-top: 0; }
+    form { display: grid; gap: 1rem; }
+    input[type=text] { width: 100%; padding: 12px 14px; border: 1px solid #d8dde8; border-radius: 12px; font-size: 1rem; }
+    button { background: #4b6ffb; color: #fff; border: none; padding: 12px 18px; border-radius: 12px; cursor: pointer; font-size: 1rem; }
+    button:hover { background: #3c5ce0; }
+    .answer { margin-top: 1.5rem; padding: 1.5rem; background: #eef2ff; border: 1px solid #d8e0ff; border-radius: 14px; white-space: pre-wrap; }
+    .hint { color: #5b6b8f; margin-top: 0.5rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>GraphRAG Question Interface</h1>
+    <p class="hint">Ask a question about the projects, people, technologies, and departments in the pipeline.</p>
+    <form action="/ask" method="post">
+      <input type="text" name="question" placeholder="What technology does Project Alpha use?" value="{{ question or '' }}" required />
+      <button type="submit">Ask</button>
+    </form>
+
+    {% if answer is not none %}
+    <div class="answer">
+      <strong>Answer:</strong>
+      <div>{{ answer }}</div>
+    </div>
+    {% endif %}
+  </div>
+</body>
+</html>

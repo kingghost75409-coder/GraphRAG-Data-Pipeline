@@ -1,0 +1,2 @@
+Meeting Note #0008 — Project Orion Sync
+Project Orion relies on Kubernetes for its core data infrastructure. David Okafor reports directly to the Department of Operations on Project Orion matters. Alice Chen collaborates with Department of Operations to deliver Project Orion on Kubernetes. Project Orion is led by Bharat Nair and uses technology Apache Kafka. Project Orion is funded by Department of Marketing. Project Orion is funded by Department of Finance. Elena Petrova collaborates with Department of Finance to deliver Project Orion on Kubernetes.

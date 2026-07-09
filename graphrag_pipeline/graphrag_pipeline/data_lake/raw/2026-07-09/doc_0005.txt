@@ -1,0 +1,2 @@
+Meeting Note #0005 — Project Atlas Sync
+Alice Chen collaborates with Department of Marketing to deliver Project Atlas on Terraform. Project Atlas is led by Carla Gomez and uses technology PyTorch. Project Atlas is led by Carla Gomez and uses technology Snowflake. Carla Gomez collaborates with Department of R&D to deliver Project Atlas on Terraform.

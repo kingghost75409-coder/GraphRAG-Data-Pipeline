@@ -1,0 +1,19 @@
+# Core distributed processing
+ray[default]==2.56.0
+
+# Orchestration
+prefect==3.7.7
+
+# Embeddings (production path; falls back automatically if unavailable)
+sentence-transformers>=3.0.0
+torch>=2.2.0            # CPU wheel recommended: pip install torch --index-url https://download.pytorch.org/whl/cpu
+
+# Entity/relationship extraction
+spacy>=3.8.0
+# python -m spacy download en_core_web_sm
+
+# Vector DB client
+qdrant-client>=1.12.0
+
+# Graph DB client
+neo4j>=5.24.0

@@ -1,0 +1,2 @@
+Meeting Note #0002 — Project Orion Sync
+The current status of Project Orion is completed ahead of schedule. Carla Gomez reports directly to the Department of R&D on Project Orion matters. Project Orion is led by Alice Chen and uses technology PyTorch. Elena Petrova reports directly to the Department of Finance on Project Orion matters. The current status of Project Orion is delayed. Elena Petrova collaborates with Department of R&D to deliver Project Orion on PostgreSQL. Project Orion is led by Bharat Nair and uses technology PostgreSQL.

@@ -1,0 +1,2 @@
+Meeting Note #0003 — Project Alpha Sync
+David Okafor reports directly to the Department of Marketing on Project Alpha matters. Carla Gomez reports directly to the Department of Marketing on Project Alpha matters. The current status of Project Alpha is at risk. Project Alpha relies on PostgreSQL for its core data infrastructure. Project Alpha is led by Bharat Nair and uses technology Kubernetes. Alice Chen reports directly to the Department of Marketing on Project Alpha matters. David Okafor collaborates with Department of Operations to deliver Project Alpha on PyTorch.
